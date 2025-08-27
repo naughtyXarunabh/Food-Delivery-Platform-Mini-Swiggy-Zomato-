@@ -1,0 +1,26 @@
+{
+  "name": "food-delivery-platform",
+  "version": "1.0.0",
+  "description": "A full-stack food delivery platform similar to Swiggy/Zomato",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "test": "cd backend && npm test && cd ../frontend && npm test"
+  },
+  "keywords": [
+    "food-delivery",
+    "nodejs",
+    "react",
+    "postgresql",
+    "mongodb"
+  ],
+  "author": "Aruna",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
